@@ -1,0 +1,46 @@
+[33mcommit 21dfef3f38c828ce23d297ba3d2995d9d2d369bb[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Jessani_radhika <jessani.radhika@gmail.com>
+Date:   Sun Sep 21 11:42:44 2025 +0530
+
+    Clean commit without secrets
+
+ backend/temp/jd.pdf     |   0
+ backend/temp/resume.pdf |   0
+ evaluations.db          | Bin [31m20480[m -> [32m0[m bytes
+ evaluations.xlsx        | Bin [31m5087[m -> [32m0[m bytes
+ resume_eval.db          | Bin [31m16384[m -> [32m0[m bytes
+ resumes.db              | Bin [31m36864[m -> [32m0[m bytes
+ temp_resume.docx        | Bin [31m29240[m -> [32m0[m bytes
+ temp_resume.pdf         | Bin [31m185880[m -> [32m0[m bytes
+ 8 files changed, 0 insertions(+), 0 deletions(-)
+
+[33mcommit 483eda054ae355092b47ada1fd326bf9ec367216[m
+Author: Jessani_radhika <jessani.radhika@gmail.com>
+Date:   Sun Sep 21 11:32:31 2025 +0530
+
+    Remove .env file from repository
+
+ .env | 1 [31m-[m
+ 1 file changed, 1 deletion(-)
+
+[33mcommit 5f1828beb6907c0d15ce96efb319a0cd5ffca3a3[m
+Author: Jessani_radhika <jessani.radhika@gmail.com>
+Date:   Sun Sep 21 11:25:27 2025 +0530
+
+    Initial commit with app, backend, and .gitignore
+
+ .env                                     |   1 [32m+[m
+ .gitignore                               | Bin [31m0[m -> [32m418[m bytes
+ .streamlit/config.toml                   |   6 [32m+[m
+ app.py                                   | 327 [32m+++++++++++++++++++++++++++++++[m
+ backend/__pycache__/main.cpython-313.pyc | Bin [31m0[m -> [32m5339[m bytes
+ backend/main.py                          | 104 [32m++++++++++[m
+ backend/temp/jd.pdf                      |   0
+ backend/temp/resume.pdf                  |   0
+ evaluations.db                           | Bin [31m0[m -> [32m20480[m bytes
+ evaluations.xlsx                         | Bin [31m0[m -> [32m5087[m bytes
+ resume_eval.db                           | Bin [31m0[m -> [32m16384[m bytes
+ resumes.db                               | Bin [31m0[m -> [32m36864[m bytes
+ temp_resume.docx                         | Bin [31m0[m -> [32m29240[m bytes
+ temp_resume.pdf                          | Bin [31m0[m -> [32m185880[m bytes
+ 14 files changed, 438 insertions(+)
