@@ -1,0 +1,6 @@
+[theme]
+primaryColor = "#D946EF"          # Magenta Accent
+backgroundColor = "#0F0A1E"       # Deep Violet Black
+secondaryBackgroundColor = "#1E1633"  
+textColor = "#FDF4FF"             # Light Lavender White
+font = "serif"
